@@ -1,10 +1,12 @@
 # Hi, I'm Harshita Nagasubramanian! 👋
 
-**Data Science Graduate | Applied AI | Data Analytics | Business Intelligence | Automation**
+**Data Science Graduate | Data Analytics | Business Intelligence | Automation**
 
 I'm a Data Science graduate from Wilfrid Laurier University with a passion for transforming complex data into meaningful insights and building solutions that make people's work easier.
 
 Through my experience at Sun Life Financial and the Ontario Ministry of Municipal Affairs and Housing, I've worked on everything from executive Power BI dashboards and data integration pipelines to Python-powered automation tools. I enjoy working at the intersection of data, technology, and business, especially when the result is something people can actually use.
+
+---
 
 ### 🛠️ Technical Skills
 
@@ -15,6 +17,8 @@ Through my experience at Sun Life Financial and the Ontario Ministry of Municipa
 - **Mathematical Modeling & Simulation:** NetworkX, Graph Theory, Monte Carlo Simulation, Stochastic Modeling, Algorithm Optimization
 - **Development & Automation:** FastAPI, Next.js, Flask, HTML/CSS, Power Automate, Git, GitHub
 - **Business & Productivity:** Excel, PowerPoint, SharePoint, Jira, Confluence, Planview, Agile Methodologies
+
+---
 
 ### 🚀 Featured Projects
 
@@ -38,12 +42,16 @@ Through my experience at Sun Life Financial and the Ontario Ministry of Municipa
 
 - **A Pinch of Chance | Randomized Meal Planning & Automation**
 
-  Built a weekly meal-planning tool that uses randomized meal selection to simplify everyday food decisions. Designed a practical solution that combines structured recipe data and automated meal scheduling to reduce the time and effort spent planning meals.
+  Built a mini-project that acts as a weekly meal-planning tool that uses randomized meal selection to simplify everyday food decisions. Designed a practical solution that combines structured recipe data and automated meal scheduling to reduce the time and effort spent planning meals.
 
+  [GitHub Repository](https://github.com/smokytrails/a-pinch-of-chance)
+  
 - **Employment in Canada | Exploratory Data Analysis & Visualization**
 
   Explored Canadian employment statistics through exploratory data analysis and visualizations, examining workforce patterns and trends across geographical regions and time periods.
 
+  [GitHub Repository](https://github.com/smokytrails/employment-in-canada)
+  
 - **What Makes the Best Wine? | Predictive Analytics**
 
   Explored the relationship between chemical properties and wine quality using R, principal component analysis, multiple linear regression, and feature engineering to identify meaningful predictors of wine quality.
@@ -52,6 +60,8 @@ Through my experience at Sun Life Financial and the Ontario Ministry of Municipa
 
   Analyzed employee reviews across 13 years using classification, statistical techniques, and exploratory data analysis to investigate trends in employee satisfaction.
 
+  [GitHub Repository](https://github.com/smokytrails/voices-of-walmart)
+  
 - **Decoding Feelings via Emojis | Natural Language Processing**
 
   Applied Python-based NLP and sentiment analysis to examine relationships between emojis and emotional expression in social media data.
@@ -59,6 +69,10 @@ Through my experience at Sun Life Financial and the Ontario Ministry of Municipa
 - **Maze Generator | Interactive Web Application**
 
   Built a fun, interactive maze game using Flask and JavaScript, allowing users to customize maze dimensions, navigate generated mazes directly in their browser, and download their creations as PNG images.
+
+  [GitHub Repository](https://github.com/smokytrails/maze-generator)
+
+---
 
 ### 💼 Professional Experience
 
@@ -72,6 +86,8 @@ Through my experience at Sun Life Financial and the Ontario Ministry of Municipa
 
   Built reporting and automation solutions supporting provincial housing programs, improving access to operational and financial insights while reducing manual reporting effort.
 
+---
+
 ### 🎓 Education
 
 **Wilfrid Laurier University**
@@ -79,6 +95,8 @@ Through my experience at Sun Life Financial and the Ontario Ministry of Municipa
 Honours Bachelor of Science in Data Science  
 Big Data Concentration | Management Option | Co-op  
 Graduated August 2026
+
+---
 
 ### 📫 Let's Connect!
 
