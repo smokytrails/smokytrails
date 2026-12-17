@@ -1,25 +1,44 @@
 # Hi, I'm Harshita Nagasubramanian! 👋
 
-**Data Science Graduate | Data Analytics | Business Intelligence | Automation**
+**Data Science Graduate | Applied AI | Data Analytics | Business Intelligence | Automation**
 
 I'm a Data Science graduate from Wilfrid Laurier University with a passion for transforming complex data into meaningful insights and building solutions that make people's work easier.
 
-Through my experience at Sun Life and the Ontario Ministry of Municipal Affairs and Housing, I've worked on everything from executive Power BI dashboards and data integration pipelines to Python-powered automation tools. I enjoy working at the intersection of data, technology, and business, especially when the result is something people can actually use.
+Through my experience at Sun Life Financial and the Ontario Ministry of Municipal Affairs and Housing, I've worked on everything from executive Power BI dashboards and data integration pipelines to Python-powered automation tools. I enjoy working at the intersection of data, technology, and business, especially when the result is something people can actually use.
 
 ### 🛠️ Technical Skills
 
 - **Programming:** Python, SQL, R, JavaScript, TypeScript
-- **Data Analytics & Visualization:** Power BI, DAX, Power Query, Pandas, NumPy, Matplotlib, Statistical Analysis
-- **Databases & Data Engineering:** PostgreSQL, MySQL, Supabase, ETL, Data Modeling, OData
-- **Machine Learning:** Scikit-learn, Classification, Regression, NLP, Feature Engineering
-- **Development & Automation:** FastAPI, Next.js, HTML/CSS, Power Automate, Git, GitHub
-- **Business & Productivity:** Excel, PowerPoint, SharePoint, Jira, Agile Methodologies
+- **Data Analytics & Visualization:** Power BI, Tableau, DAX, Power Query, Pandas, NumPy, Matplotlib, Seaborn, Statistical Analysis
+- **Databases & Data Engineering:** PostgreSQL, MySQL, Supabase, Databricks, PySpark, ETL, Data Modeling, OData
+- **AI & Machine Learning:** Scikit-learn, Classification, Regression, NLP, Feature Engineering, Constraint Satisfaction, Heuristic Search
+- **Mathematical Modeling & Simulation:** NetworkX, Graph Theory, Monte Carlo Simulation, Stochastic Modeling, Algorithm Optimization
+- **Development & Automation:** FastAPI, Next.js, Flask, HTML/CSS, Power Automate, Git, GitHub
+- **Business & Productivity:** Excel, PowerPoint, SharePoint, Jira, Confluence, Planview, Agile Methodologies
 
 ### 🚀 Featured Projects
+
+- **Inside the Algorithm | Explainable AI & Algorithm Optimization**
+
+  Engineered explainable AI solvers for four logic puzzles using Python, NetworkX, graph theory, and constraint satisfaction. Optimized backtracking through pruning, constraint propagation, and search heuristics, reducing median search nodes by 78–98% across 590 benchmark runs. Developed interactive visualizations to demonstrate algorithmic reasoning and decision-making.
+
+  [GitHub Repository](https://github.com/smokytrails/inside-the-algorithm)
+
+- **Patient Zero | Stochastic Simulation & Statistical Analysis**
+
+  Developed a stochastic SIRV epidemiological simulation using Python and NetworkX to investigate disease transmission and vaccination effectiveness across three network topologies. Conducted 56,700 Monte Carlo simulations, performed statistical analysis, and developed interactive Tableau dashboards to communicate findings.
+
+  [GitHub Repository](https://github.com/smokytrails/patient-zero) | [Tableau Dashboard](https://public.tableau.com/app/profile/harshita.nagasubramanian/viz/PatientZero/Dashboard4)
 
 - **City4Students | Student Information Platform**
 
   Developing a student-focused information platform for Kitchener-Waterloo using Python, FastAPI, Next.js, and Supabase. Integrating automated data collection, database pipelines, and hybrid retrieval to help students discover relevant local events and resources.
+
+  [Live Website](https://city4students-new-zeta.vercel.app/)
+
+- **A Pinch of Chance | Randomized Meal Planning & Automation**
+
+  Built a weekly meal-planning tool that uses randomized meal selection to simplify everyday food decisions. Designed a practical solution that combines structured recipe data and automated meal scheduling to reduce the time and effort spent planning meals.
 
 - **Employment in Canada | Exploratory Data Analysis & Visualization**
 
