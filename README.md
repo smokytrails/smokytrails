@@ -13,7 +13,7 @@ Through my experience at Sun Life Financial and the Ontario Ministry of Municipa
 - **Programming:** Python, SQL, R, JavaScript, TypeScript
 - **Data Analytics & Visualization:** Power BI, Tableau, DAX, Power Query, Pandas, NumPy, Matplotlib, Seaborn, Statistical Analysis
 - **Databases & Data Engineering:** PostgreSQL, MySQL, Supabase, Databricks, PySpark, ETL, Data Modeling, OData
-- **AI & Machine Learning:** Scikit-learn, Classification, Regression, NLP, Feature Engineering, Constraint Satisfaction, Heuristic Search
+- **AI & Machine Learning:** Scikit-learn, Classification, Regression, NLP, Feature Engineering, Reinforcement Learning, Constraint Satisfaction, Heuristic Search
 - **Mathematical Modeling & Simulation:** NetworkX, Graph Theory, Monte Carlo Simulation, Stochastic Modeling, Algorithm Optimization
 - **Development & Automation:** FastAPI, Next.js, Flask, HTML/CSS, Power Automate, Git, GitHub
 - **Business & Productivity:** Excel, PowerPoint, SharePoint, Jira, Confluence, Planview, Agile Methodologies
@@ -40,18 +40,24 @@ Through my experience at Sun Life Financial and the Ontario Ministry of Municipa
 
   [Live Website](https://city4students-new-zeta.vercel.app/)
 
+- **AI Plays Snake | Reinforcement Learning & Game AI**
+
+  Developed a reinforcement learning agent capable of learning to play Snake autonomously through trial and error. Designed a custom game environment, state representation, and reward system, training the agent over 15,000 episodes. Evaluated learning progression and gameplay performance through statistical visualizations, comparative analysis, and animated gameplay demonstrations.
+
+  [GitHub Repository](https://github.com/smokytrails/ai-plays-snake)
+
 - **A Pinch of Chance | Randomized Meal Planning & Automation**
 
   Built a mini-project that acts as a weekly meal-planning tool that uses randomized meal selection to simplify everyday food decisions. Designed a practical solution that combines structured recipe data and automated meal scheduling to reduce the time and effort spent planning meals.
 
   [GitHub Repository](https://github.com/smokytrails/a-pinch-of-chance)
-  
+
 - **Employment in Canada | Exploratory Data Analysis & Visualization**
 
   Explored Canadian employment statistics through exploratory data analysis and visualizations, examining workforce patterns and trends across geographical regions and time periods.
 
   [GitHub Repository](https://github.com/smokytrails/employment-in-canada)
-  
+
 - **What Makes the Best Wine? | Predictive Analytics**
 
   Explored the relationship between chemical properties and wine quality using R, principal component analysis, multiple linear regression, and feature engineering to identify meaningful predictors of wine quality.
@@ -61,7 +67,7 @@ Through my experience at Sun Life Financial and the Ontario Ministry of Municipa
   Analyzed employee reviews across 13 years using classification, statistical techniques, and exploratory data analysis to investigate trends in employee satisfaction.
 
   [GitHub Repository](https://github.com/smokytrails/voices-of-walmart)
-  
+
 - **Decoding Feelings via Emojis | Natural Language Processing**
 
   Applied Python-based NLP and sentiment analysis to examine relationships between emojis and emotional expression in social media data.
@@ -76,15 +82,35 @@ Through my experience at Sun Life Financial and the Ontario Ministry of Municipa
 
 ### 💼 Professional Experience
 
-- **Sun Life Financial | Digital Transformation & Data Analytics**
+- **Sun Life Financial | Digital Enterprise Coordinator**
 
-  Worked across two internships developing data-driven solutions to improve enterprise reporting, portfolio visibility, and operational efficiency. Built interactive Power BI dashboards for executive stakeholders, including the CIO, supporting oversight of $250M+ in strategic initiatives. Developed SQL and OData integrations to consolidate enterprise data from Planview, and used Python to automate reporting workflows, reducing repetitive manual work by 35+ hours annually.
+  *January 2026 – April 2026*
 
-  Beyond development, collaborated with cross-functional teams to gather requirements, improve data consistency, and translate complex business needs into scalable reporting and automation solutions.
+  Developed scalable enterprise data integration and automation solutions within Digital Business and Technology Solutions (DBTS). Engineered custom OData feeds using dynamic SQL to extract and validate approximately 114 stakeholder-defined fields from Planview Portfolios, and developed cross-source data models integrating Planview and AgilePlace to strengthen enterprise reporting capabilities.
 
-- **Ontario Ministry of Municipal Affairs and Housing | Program Analytics**
+  Built an automated dashboard-to-PDF exporter using Python, JavaScript, HTML, and CSS, incorporating dynamic field mapping and reusable data templates to reconstruct Power BI dashboards and eliminate manual reporting workflows.
 
-  Built reporting and automation solutions supporting provincial housing programs, improving access to operational and financial insights while reducing manual reporting effort.
+  Collaborated on the Portfolio Management Dashboard to connect strategy-level and work-level data, improving visibility into financial roll-ups and the relationship between enterprise strategy and operational execution.
+
+- **Sun Life Financial | Digital Transformation Coordinator**
+
+  *May 2025 – August 2025*
+
+  Supported enterprise digital transformation and strategic portfolio management through data analytics, business intelligence, and process automation. Designed and iterated on the Strategic Initiatives Dashboard in Power BI, enabling executive stakeholders, including the CIO, to oversee $250M+ in strategic initiatives and improve alignment with organizational objectives.
+
+  Developed a GenAI dashboard from the ground up, translating stakeholder requirements into actionable insights through data modeling and interactive visualizations within an Agile environment.
+
+  Automated Agile Health Check reporting using Python, saving 35+ hours of manual effort annually, and developed a survey-merging tool to support scalable GenAI analysis. Also won a DBTS Hackathon for developing an innovative mentor-matching solution.
+
+- **Ontario Ministry of Municipal Affairs and Housing | Program Analyst**
+
+  *September 2024 – December 2024*
+
+  Supported data-driven decision-making and reporting modernization across provincial housing programs. Developed interactive Power BI dashboards for the Canada-Ontario Housing Benefit (COHB) Program, providing visibility into financial performance and operational KPIs while reducing manual data summarization effort by 60%.
+
+  Automated complex Excel reporting workbooks and integrated them with Power BI, eliminating manual updates for 70+ projects across three major provincial housing programs.
+
+  Contributed to accessible government reporting by developing screen-reader-compatible PowerPoint presentations, ensuring financial and operational insights could be communicated effectively to diverse stakeholders.
 
 ---
 
